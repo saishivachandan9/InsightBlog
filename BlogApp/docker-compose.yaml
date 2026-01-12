@@ -1,0 +1,52 @@
+version: "3.8"
+
+services:
+  blogapp:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./app.log:/app/app.log
+    networks:
+      - monitoring_network
+
+  loki:
+    image: grafana/loki:2.8.2
+    ports:
+      - "3100:3100"
+    command: -config.file=/etc/loki/local-config.yaml
+    networks:
+      - monitoring_network
+
+  promtail:
+    image: grafana/promtail:2.8.2
+    volumes:
+      - ./Monitoring/promtail-config.yml:/etc/promtail/config.yml
+      - ./app.log:/app/app.log
+    command: -config.file=/etc/promtail/config.yml
+    networks:
+      - monitoring_network
+    depends_on:
+      - loki
+
+  grafana:
+    image: grafana/grafana:9.4.3
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_AUTH_ANONYMOUS_ENABLED=true
+    volumes:
+      - grafana-data:/var/lib/grafana
+    networks:
+      - monitoring_network
+    depends_on:
+      - loki
+
+networks:
+  monitoring_network:
+    driver: bridge
+
+volumes:
+  grafana-data:

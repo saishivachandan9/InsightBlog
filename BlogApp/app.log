@@ -1,0 +1,124 @@
+2025-11-05 08:38:49,257 - INFO - Starting Blog API Flask app...
+2025-11-05 08:38:49,294 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.174:5000
+2025-11-05 08:38:49,294 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-05 05:24:55,255 - INFO - Starting Blog API Flask app...
+2025-11-05 05:24:55,268 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.0.2:5000
+2025-11-05 05:24:55,269 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-05 05:25:23,621 - INFO - POST /blogs - New blog added: {'title': 'Postman test entry', 'content': 'This blog was added via Postman'}
+2025-11-05 05:25:23,624 - INFO - 172.17.0.1 - - [05/Nov/2025 05:25:23] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-05 06:03:50,372 - INFO - POST /blogs - New blog added: {'title': 'Grafana test entry', 'content': 'This should appear in Grafana'}
+2025-11-05 06:03:50,385 - INFO - 172.17.0.1 - - [05/Nov/2025 06:03:50] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-07 16:13:01,341 - INFO - Starting Blog API Flask app...
+2025-11-07 16:13:01,375 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.100.8.119:5000
+2025-11-07 16:13:01,376 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-07 16:17:13,680 - INFO - Starting Blog API Flask app...
+2025-11-07 16:17:13,703 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.100.8.119:5000
+2025-11-07 16:17:13,703 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-07 16:21:42,151 - INFO - Starting Blog API Flask app...
+2025-11-07 16:21:42,216 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.100.8.119:5000
+2025-11-07 16:21:42,216 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-07 16:21:52,079 - INFO - Serving frontend at /
+2025-11-07 16:21:52,166 - INFO - 127.0.0.1 - - [07/Nov/2025 16:21:52] "GET / HTTP/1.1" 200 -
+2025-11-07 16:21:52,244 - INFO - 127.0.0.1 - - [07/Nov/2025 16:21:52] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-07 16:21:52,248 - INFO - 127.0.0.1 - - [07/Nov/2025 16:21:52] "GET /static/app.js HTTP/1.1" 200 -
+2025-11-07 16:21:52,386 - INFO - GET /blogs called.
+2025-11-07 16:21:52,388 - INFO - 127.0.0.1 - - [07/Nov/2025 16:21:52] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 16:21:52,394 - INFO - 127.0.0.1 - - [07/Nov/2025 16:21:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-07 16:24:18,816 - INFO - POST /blogs - New blog added: {'title': 'Tech & Innovation', 'content': 'Title: How Artificial Intelligence is Transforming Everyday Life\nDate: November 7, 2025\nAuthor: Sai Shiva Chandan\n\nContent:\nArtificial Intelligence (AI) is no longer a futuristic concept — it’s part of our daily lives. From personalized recommendations on Netflix to voice assistants like Alexa and Google Assistant, AI is shaping how we interact with technology.\n\nIn the coming years, AI is expected to revolutionize healthcare, education, and even agriculture through automation, predictive analytics, and smarter decision-making. While this brings immense benefits, it also raises concerns around data privacy and ethics.\n\nTags: #AI #MachineLearning #Technology'}
+2025-11-07 16:24:18,817 - INFO - 127.0.0.1 - - [07/Nov/2025 16:24:18] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-07 16:24:18,825 - INFO - GET /blogs called.
+2025-11-07 16:24:18,828 - INFO - 127.0.0.1 - - [07/Nov/2025 16:24:18] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 17:46:19,759 - INFO - Starting Blog API Flask app...
+2025-11-07 17:46:19,825 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.104:5000
+2025-11-07 17:46:19,826 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-07 17:48:11,322 - INFO - Serving frontend at /
+2025-11-07 17:48:11,401 - INFO - 127.0.0.1 - - [07/Nov/2025 17:48:11] "GET / HTTP/1.1" 200 -
+2025-11-07 17:48:34,145 - INFO - GET /blogs called.
+2025-11-07 17:48:34,147 - INFO - 127.0.0.1 - - [07/Nov/2025 17:48:34] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 17:48:52,690 - INFO - Serving frontend at /
+2025-11-07 17:48:52,695 - INFO - 127.0.0.1 - - [07/Nov/2025 17:48:52] "GET / HTTP/1.1" 200 -
+2025-11-07 17:48:52,735 - INFO - 127.0.0.1 - - [07/Nov/2025 17:48:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-07 17:48:52,738 - INFO - 127.0.0.1 - - [07/Nov/2025 17:48:52] "[36mGET /static/app.js HTTP/1.1[0m" 304 -
+2025-11-07 17:48:52,804 - INFO - GET /blogs called.
+2025-11-07 17:48:52,806 - INFO - 127.0.0.1 - - [07/Nov/2025 17:48:52] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 17:48:52,809 - INFO - 127.0.0.1 - - [07/Nov/2025 17:48:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-07 17:49:30,434 - INFO - POST /blogs - New blog added: {'title': 'Programming Blog Post', 'content': 'Title: Top 5 Python Libraries Every Developer Should Know in 2025\nDate: November 7, 2025\nAuthor: Rohan Verma\n\nContent:\nPython continues to dominate the developer landscape. Here are five must-know libraries for 2025:\n\nTensorFlow – for machine learning and AI.\n\nFastAPI – for high-performance web applications.\n\nPandas – for data analysis and manipulation.\n\nBeautifulSoup – for web scraping.\n\nMatplotlib – for data visualization.\n\nLearning to use these effectively can elevate your coding projects to the next level.\n\nTags: #Python #Coding #Developers'}
+2025-11-07 17:49:30,437 - INFO - 127.0.0.1 - - [07/Nov/2025 17:49:30] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-07 17:49:30,442 - INFO - GET /blogs called.
+2025-11-07 17:49:30,445 - INFO - 127.0.0.1 - - [07/Nov/2025 17:49:30] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 17:56:05,492 - INFO - Starting Blog API Flask app...
+2025-11-07 17:56:05,526 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.104:5000
+2025-11-07 17:56:05,527 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-07 18:12:58,084 - INFO - POST /blogs - New blog added: {'title': 'Opinion Blog Post', 'content': 'Title: Why Digital Privacy Should Be Our Top Priority\nDate: November 7, 2025\nAuthor: Ananya Rao\n\nContent:\nIn a hyper-connected world, our personal data is constantly being tracked, stored, and analyzed. While convenience has increased, so has vulnerability. Companies must be transparent, and users need to be educated about how their data is used.\n\nDigital privacy isn’t just a right — it’s a necessity for maintaining trust and freedom online.\n\nTags: #CyberSecurity #Privacy #Opinion'}
+2025-11-07 18:12:58,092 - INFO - 127.0.0.1 - - [07/Nov/2025 18:12:58] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-07 18:12:58,105 - INFO - GET /blogs called.
+2025-11-07 18:12:58,110 - INFO - 127.0.0.1 - - [07/Nov/2025 18:12:58] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 12:54:38,278 - INFO - Starting Blog API Flask app...
+2025-11-07 12:54:38,288 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.3:5000
+2025-11-07 12:54:38,290 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-07 12:56:05,218 - INFO - Serving frontend at /
+2025-11-07 12:56:05,239 - INFO - 172.18.0.1 - - [07/Nov/2025 12:56:05] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-07 12:56:05,309 - INFO - 172.18.0.1 - - [07/Nov/2025 12:56:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-07 12:56:05,310 - INFO - 172.18.0.1 - - [07/Nov/2025 12:56:05] "[36mGET /static/app.js HTTP/1.1[0m" 304 -
+2025-11-07 12:56:05,451 - INFO - GET /blogs called.
+2025-11-07 12:56:05,454 - INFO - 172.18.0.1 - - [07/Nov/2025 12:56:05] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 13:00:31,625 - INFO - POST /blogs - New blog added: {'title': 'Why Digital Privacy Should Be Our Top Priority', 'content': 'Date: November 7, 2025\nAuthor: Ananya Rao\n\nContent:\nIn a hyper-connected world, our personal data is constantly being tracked, stored, and analyzed. While convenience has increased, so has vulnerability. Companies must be transparent, and users need to be educated about how their data is used.\n\nDigital privacy isnâ€™t just a right â€” itâ€™s a necessity for maintaining trust and freedom online.\n\nTags: #CyberSecurity #Privacy #Opinion'}
+2025-11-07 13:00:31,638 - INFO - 172.18.0.1 - - [07/Nov/2025 13:00:31] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-07 13:00:31,665 - INFO - GET /blogs called.
+2025-11-07 13:00:31,670 - INFO - 172.18.0.1 - - [07/Nov/2025 13:00:31] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 13:05:22,106 - INFO - POST /blogs - New blog added: {'content': 'This is a test post to verify monitoring.', 'title': 'Test Dashboard Post'}
+2025-11-07 13:05:22,122 - INFO - 172.18.0.1 - - [07/Nov/2025 13:05:22] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-07 13:08:41,024 - INFO - POST /blogs - New blog added: {'title': 'Why Python Is Still the King of Programming', 'content': 'Author: Riya Mehta\nDate: October 28, 2025\nCategory: Programming\n\nPython remains the top choice for developers because of its simplicity and versatility. From data science to web development, Pythonâ€™s vast ecosystem makes it the most loved programming language of 2025.\n\nTags: #Python #Coding #Developers'}
+2025-11-07 13:08:41,031 - INFO - 172.18.0.1 - - [07/Nov/2025 13:08:41] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-07 13:08:41,041 - INFO - GET /blogs called.
+2025-11-07 13:08:41,042 - INFO - 172.18.0.1 - - [07/Nov/2025 13:08:41] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 13:11:01,077 - INFO - POST /blogs - New blog added: {'title': 'How to Reduce Your Digital Carbon Footprint', 'content': 'Author: Arjun Patel\nDate: October 18, 2025\nCategory: Environment\n\nEvery Google search, video stream, and email contributes to carbon emissions. Simple steps like dark mode, file cleanup, and mindful browsing can make your online habits more sustainable.\n\nTags: #Environment #Sustainability #GreenTech'}
+2025-11-07 13:11:01,082 - INFO - 172.18.0.1 - - [07/Nov/2025 13:11:01] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-07 13:11:01,096 - INFO - GET /blogs called.
+2025-11-07 13:11:01,098 - INFO - 172.18.0.1 - - [07/Nov/2025 13:11:01] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 16:05:22,606 - INFO - Serving frontend at /
+2025-11-07 16:05:22,709 - INFO - 172.18.0.1 - - [07/Nov/2025 16:05:22] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-07 16:05:22,767 - INFO - 172.18.0.1 - - [07/Nov/2025 16:05:22] "[36mGET /static/app.js HTTP/1.1[0m" 304 -
+2025-11-07 16:05:22,768 - INFO - 172.18.0.1 - - [07/Nov/2025 16:05:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-07 16:05:22,887 - INFO - GET /blogs called.
+2025-11-07 16:05:22,890 - INFO - 172.18.0.1 - - [07/Nov/2025 16:05:22] "GET /blogs HTTP/1.1" 200 -
+2025-11-07 16:06:38,578 - INFO - POST /blogs - New blog added: {'title': 'Understanding Monitoring and Logging in Web Apps', 'content': 'Author: Rohit Kumar\nDate: November 7, 2025\nCategory: Web Development\n\nMonitoring tracks real-time system performance, while logging records events and errors. Together, they help developers maintain healthy, secure web applications â€” essential for scalable systems.\n\nTags: #WebDev #Monitoring #Logging'}
+2025-11-07 16:06:38,582 - INFO - 172.18.0.1 - - [07/Nov/2025 16:06:38] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-07 16:06:38,597 - INFO - GET /blogs called.
+2025-11-07 16:06:38,600 - INFO - 172.18.0.1 - - [07/Nov/2025 16:06:38] "GET /blogs HTTP/1.1" 200 -
+2025-11-08 04:46:35,623 - INFO - DELETE /blogs/4 - Blog deleted: {'title': 'Understanding Monitoring and Logging in Web Apps', 'content': 'Author: Rohit Kumar\nDate: November 7, 2025\nCategory: Web Development\n\nMonitoring tracks real-time system performance, while logging records events and errors. Together, they help developers maintain healthy, secure web applications â€” essential for scalable systems.\n\nTags: #WebDev #Monitoring #Logging'}
+2025-11-08 04:46:35,664 - INFO - 172.18.0.1 - - [08/Nov/2025 04:46:35] "DELETE /blogs/4 HTTP/1.1" 200 -
+2025-11-08 04:46:35,686 - INFO - GET /blogs called.
+2025-11-08 04:46:35,690 - INFO - 172.18.0.1 - - [08/Nov/2025 04:46:35] "GET /blogs HTTP/1.1" 200 -
+2025-11-08 05:14:03,161 - INFO - POST /blogs - New blog added: {'title': 'The Zion Adventure Photog', 'content': 'Key takeaways\n\nHave a clear purpose for your blog. Arika successfully showcases her photography portfolio and establishes her expertise of the Zion area. This clear purpose helps her to focus her content and to attract the right audience.\n\n\nBe an expert in your field. Arika is an expert in canyoneering and hiking, and her knowledge comes through in her blog posts. She provides detailed guidance on these activities, which is invaluable to her audience.'}
+2025-11-08 05:14:03,184 - INFO - 172.18.0.1 - - [08/Nov/2025 05:14:03] "[35m[1mPOST /blogs HTTP/1.1[0m" 201 -
+2025-11-08 05:14:03,207 - INFO - GET /blogs called.
+2025-11-08 05:14:03,210 - INFO - 172.18.0.1 - - [08/Nov/2025 05:14:03] "GET /blogs HTTP/1.1" 200 -
+2025-11-08 05:14:41,675 - INFO - DELETE /blogs/4 - Blog deleted: {'title': 'The Zion Adventure Photog', 'content': 'Key takeaways\n\nHave a clear purpose for your blog. Arika successfully showcases her photography portfolio and establishes her expertise of the Zion area. This clear purpose helps her to focus her content and to attract the right audience.\n\n\nBe an expert in your field. Arika is an expert in canyoneering and hiking, and her knowledge comes through in her blog posts. She provides detailed guidance on these activities, which is invaluable to her audience.'}
+2025-11-08 05:14:41,680 - INFO - 172.18.0.1 - - [08/Nov/2025 05:14:41] "DELETE /blogs/4 HTTP/1.1" 200 -
+2025-11-08 05:14:41,695 - INFO - GET /blogs called.
+2025-11-08 05:14:41,698 - INFO - 172.18.0.1 - - [08/Nov/2025 05:14:41] "GET /blogs HTTP/1.1" 200 -

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BlogApp - Frontend</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>BlogApp</h1>
+
+    <section id="add">
+      <h2>Add a new post</h2>
+      <form id="addForm">
+        <input id="title" placeholder="Title" required />
+        <textarea id="content" placeholder="Content" rows="4" required></textarea>
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section id="posts">
+      <h2>Posts</h2>
+      <div id="postsList">Loading...</div>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
